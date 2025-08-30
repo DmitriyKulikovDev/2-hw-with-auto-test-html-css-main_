@@ -133,7 +133,7 @@ select {
 
 table {
     /* Стили для таблицы */
-    font-size: 14px; /* изменился размер шрифта на 14*/
+    font-size: 14px; /* изменился размер шрифта */
     border-collapse: collapse;
     border: 1px solid #95a1bb;
     width: 300px;
